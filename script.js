@@ -85,77 +85,151 @@
 // NOT !
 
 
-let schoolFees = true
-let id = false
-let handOut = true
+// let schoolFees = true
+// let id = false
+// let handOut = true
 
-let entry = schoolFees && id && handOut
+// let entry = schoolFees && id && handOut
 
-console.log(entry)
+// console.log(entry)
 
-let umbrella = true
-let raincoat = false
-let booth = false
+// let umbrella = true
+// let raincoat = false
+// let booth = false
 
-let itsRaining = umbrella && raincoat && booth
+// let itsRaining = umbrella && raincoat && booth
 
-console.log(itsRaining)
+// console.log(itsRaining)
 
-let examScore = 100 > 50 
-let passed = 30 < 45
+// let examScore = 100 > 50 
+// let passed = 30 < 45
 
-let theResult = 100 > 50 && 30 < 45
+// let theResult = 100 > 50 && 30 < 45
 
-console.log(theResult)
+// console.log(theResult)
 
-let choosing = 50 >= 50
-let choosing2 = 45 < 20
-let choosing3 = "Toyosi" == "Sade"
-let usChoose = choosing && choosing2 && choosing3
+// let choosing = 50 >= 50
+// let choosing2 = 45 < 20
+// let choosing3 = "Toyosi" == "Sade"
+// let usChoose = choosing && choosing2 && choosing3
 
-console.log(usChoose)
+// console.log(usChoose)
 
-let male = "Joseph" === "Joseph"
-let hisAge = 50 == "50"
+// let male = "Joseph" === "Joseph"
+// let hisAge = 50 == "50"
 
-let momentOfTruth = male && hisAge
-console.log(momentOfTruth)
+// let momentOfTruth = male && hisAge
+// console.log(momentOfTruth)
 
-let schoolReceipt = false
-let schoolId = false
-let handOuts = true
+// let schoolReceipt = false
+// let schoolId = false
+// let handOuts = true
 
-let Ourgirl = schoolReceipt || schoolId || handOuts
-console.log(Ourgirl)
+// let Ourgirl = schoolReceipt || schoolId || handOuts
+// console.log(Ourgirl)
 
-let kid = 5 > 10
-let teen = 10 < 15
-let adult = 18 == 19
+// let kid = 5 > 10
+// let teen = 10 < 15
+// let adult = 18 == 19
 
-let audience = kid || teen || adult
+// let audience = kid || teen || adult
 
-console.log(audience)
+// console.log(audience)
 
-let email = false
-let phoneNumber = false
-let date = false
-let thumb = false
-let login= email || phoneNumber || date || thumb
-console.log(login)
+// let email = false
+// let phoneNumber = false
+// let date = false
+// let thumb = false
+// let login= email || phoneNumber || date || thumb
+// console.log(login)
 
-let myHair = true 
+// let myHair = true 
 
-let myEvidence = !myHair
+// let myEvidence = !myHair
 
-console.log(myEvidence)
+// console.log(myEvidence)
 
-let checkOut = 20 < 5 
-let checkOut2 = 10 > 5 
+// let checkOut = 20 < 5 
+// let checkOut2 = 10 > 5 
 
-let checkOutAnswer = checkOut && !checkOut2
+// let checkOutAnswer = checkOut && !checkOut2
 
-console.log(checkOutAnswer)
+// console.log(checkOutAnswer)
 
-let speakers = "Micheal" === "Temi"
-let speaker1 = !speakers
-console.log(speaker1)
+// let speakers = "Micheal" === "Temi"
+// let speaker1 = !speakers
+// console.log(speaker1)
+
+
+// if = keyword used to start a condition
+// (condition)= the test javascript checks
+// {}= the block of code that runs
+
+let age = 12
+
+if (age >= 15){
+    console.log("you are eligible to vote")}
+else{
+console.log("You are not eligible to vote")
+
+}
+
+
+let myName = "Toyosi james"
+
+if (myName === "Toyosi"){
+
+    console.log("Your name is correct")
+
+}
+
+let score = 75
+let attendance = 30
+
+if (score >= 50 && attendance >= 70){
+    console.log("student passed")
+}else{
+    console.log("student failed")
+}
+
+let temperature = 100
+
+if (temperature >= 120){
+    console.log("it is hot")
+}else{
+    console.log("it is cold")
+}
+
+
+let isLoggedIn = true
+
+if (!isLoggedIn){
+
+    console.log("Please Log In")
+}else{
+    console.log("welcome back")
+}
+
+let scores = 15
+
+if (scores >= 70){
+    console.log("Excellent")
+} else if (scores >= 50){
+    console.log("Very good")
+}else if (scores >= 40){
+    console.log("pass")
+}else {
+    console.log("fail")
+}
+
+let ageChecker = prompt("Enter Your Age")
+
+if (ageChecker <= 12){
+    alert("You are a child")
+}else if (ageChecker <= 19){
+    alert("You are a teenager")
+}else if (ageChecker <= 59){
+    alert("You are an adult")
+}else{
+    alert("You are an oldie")
+}
