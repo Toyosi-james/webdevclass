@@ -222,14 +222,70 @@ if (scores >= 70){
     console.log("fail")
 }
 
-let ageChecker = prompt("Enter Your Age")
+// let ageChecker = prompt("Enter Your Age")
 
-if (ageChecker <= 12){
-    alert("You are a child")
-}else if (ageChecker <= 19){
-    alert("You are a teenager")
-}else if (ageChecker <= 59){
-    alert("You are an adult")
-}else{
-    alert("You are an oldie")
+// if (ageChecker <= 12){
+//     alert("You are a child")
+// }else if (ageChecker <= 19){
+//     alert("You are a teenager")
+// }else if (ageChecker <= 59){
+//     alert("You are an adult")
+// }else{
+//     alert("You are an oldie")
+// }
+
+// let  spell = "Toyosi" + " "+ "James"
+
+// console.log(spell)
+
+// console.log("welcome Toyosi")
+// console.log("welcome Partrick")
+// console.log("welcome Ismail")
+// console.log("welcome seyifunmi")
+
+function greeting( name){
+
+    console.log("welcome" +" "+ name)
 }
+
+greeting("Toyosi")
+greeting("Partrick")
+greeting("Ismail")
+greeting("Shalewa")
+
+function addNumbers (a, b){
+  console.log(a + b)
+}
+addNumbers(10, 15)
+addNumbers(5 , 25)
+
+
+
+function checkResult (score){
+
+    if (score >= 50){
+        console.log('you passed')
+    }else{
+        console.log("you failed")
+    }
+}
+checkResult(55,)
+checkResult(76)
+checkResult(20)
+
+
+function testReturn (age, ages){
+    console.log(age + ages )
+}
+testReturn (55, 29)
+
+function calculatePrice (price, tax){
+    return price + tax
+}
+let total = calculatePrice(55 , 20)
+console.log(total)
+
+let myTest=  50
+
+let myAnswer = total + myTest
+console.log(myAnswer)
