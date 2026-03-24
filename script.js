@@ -253,11 +253,6 @@ greeting("Partrick")
 greeting("Ismail")
 greeting("Shalewa")
 
-function addNumbers (a, b){
-  console.log(a + b)
-}
-addNumbers(10, 15)
-addNumbers(5 , 25)
 
 
 
@@ -274,18 +269,107 @@ checkResult(76)
 checkResult(20)
 
 
-function testReturn (age, ages){
-    console.log(age + ages )
+function addNumber (a, b){
+    console.log(a + b)
 }
-testReturn (55, 29)
 
-function calculatePrice (price, tax){
-    return price + tax
+
+let myAnswer = addNumber (5,5)
+console.log(myAnswer + 5)
+
+
+function addNumbers (c, f){
+return c + f
 }
-let total = calculatePrice(55 , 20)
-console.log(total)
 
-let myTest=  50
+let myAns = addNumbers (10, 10)
+console.log(myAns + 10)
+console.log(myAns + 50 )
+console.log(myAns * 5)
 
-let myAnswer = total + myTest
-console.log(myAnswer)
+function testing(){
+    console.log("Hello World")
+    return
+    console.log("I want to run")
+    console.log("I am fly")
+}
+testing()
+
+
+// function declaration
+
+
+function myFirst(){
+console.log("Toyosi")
+}
+
+// function expression
+
+
+const greet = function (){
+    console.log("James")
+}
+greet()
+
+// arrow function
+
+const thankYou = () =>{
+
+}
+
+// Arrays
+
+// let Name = "Toyosi" primitive data type
+
+let firstName = "Patrick"
+let secondName = "Ismail"
+let thirdNme = "seyi"
+let fourthName = "Delight"
+
+
+let cars =["Toyota", "Lexus","Benz","Bmw"]
+cars [4]= "Lamborgini"
+cars [5]= "Ferrari"
+console.log(cars)
+
+let gender = ["Toyosi", 70, true]
+gender [1] = 75
+console.log(gender.length)
+
+let country = ["Nigeria","South-africa","germany","Canada","America"]
+let discover = country.length
+console.log(discover)
+
+let user = ["Ismail",2222, false,"Male"]
+let userInfo = user.length
+console.log(userInfo)
+
+let hairstyles = ["braids","shuku","Patewo","Puff puff"]
+hairstyles.push("Koroba")
+console.log(hairstyles)
+
+let foods = ["Rice","pap","yam","Noodles"]
+foods.unshift("Noodles")
+foods.pop()
+console.log(foods)
+
+let calc = [10,20,30,40,50]
+calc.shift()
+console.log(calc)
+
+let admin = {
+    name: "Toyosi",
+    age: 30,
+    gender: true
+ }
+ console.log(admin)
+
+ let students = {
+    
+    firstName: "Pamilerin",
+    lastName: "Ayomikun",
+    Age:22,
+    address:"LagosnNigeria",
+    phone: 081222344
+ }
+ console.log(students)
